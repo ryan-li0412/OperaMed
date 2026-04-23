@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-base: 250 250 247;
+    --bg-surface: 255 255 255;
+    --bg-surface-elevated: 255 255 255;
+    --bg-surface-sunken: 242 242 238;
+    --text-primary: 10 10 11;
+    --text-secondary: 107 107 102;
+    --text-tertiary: 168 168 163;
+    --border-subtle: 10 10 11;
+    --border-default: 10 10 11;
+    --accent: 245 230 99;
+    --accent-soft: 251 244 184;
+    --accent-deep: 212 196 58;
+  }
+
+  .dark {
+    --bg-base: 10 10 11;
+    --bg-surface: 23 23 26;
+    --bg-surface-elevated: 30 30 34;
+    --bg-surface-sunken: 14 14 16;
+    --text-primary: 250 250 247;
+    --text-secondary: 168 168 163;
+    --text-tertiary: 107 107 102;
+    --border-subtle: 255 255 255;
+    --border-default: 255 255 255;
+  }
+
+  * {
+    border-color: rgb(var(--border-subtle) / 0.08);
+  }
+
+  html {
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: rgb(var(--bg-base));
+    color: rgb(var(--text-primary));
+    font-feature-settings: "cv11", "ss01", "ss03";
+  }
+
+  ::selection {
+    background-color: #F5E663;
+    color: #0A0A0B;
+  }
+
+  /* Tabular numbers for financial and time data */
+  .tabular-nums,
+  .font-mono {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(10, 10, 11, 0.12);
+    border-radius: 10px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(10, 10, 11, 0.2);
+    background-clip: padding-box;
+  }
+
+  .dark ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    background-clip: padding-box;
+  }
+}
+
+@layer components {
+  .surface {
+    background-color: rgb(var(--bg-surface));
+    border: 1px solid rgb(var(--border-subtle) / 0.08);
+  }
+
+  .surface-elevated {
+    background-color: rgb(var(--bg-surface-elevated));
+    box-shadow: 0 2px 4px rgba(10, 10, 11, 0.04), 0 8px 24px rgba(10, 10, 11, 0.06);
+  }
+
+  .text-primary {
+    color: rgb(var(--text-primary));
+  }
+
+  .text-secondary {
+    color: rgb(var(--text-secondary));
+  }
+
+  .text-tertiary {
+    color: rgb(var(--text-tertiary));
+  }
+
+  .skeleton {
+    background: linear-gradient(
+      90deg,
+      rgba(10, 10, 11, 0.04) 0%,
+      rgba(245, 230, 99, 0.12) 50%,
+      rgba(10, 10, 11, 0.04) 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 2s linear infinite;
+  }
+
+  .grain-overlay {
+    position: relative;
+  }
+
+  .grain-overlay::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+    opacity: 0.03;
+    pointer-events: none;
+    mix-blend-mode: multiply;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .bg-gradient-hero {
+    background: radial-gradient(
+        ellipse at top right,
+        rgba(245, 230, 99, 0.15),
+        transparent 50%
+      ),
+      radial-gradient(ellipse at bottom left, rgba(245, 230, 99, 0.08), transparent 50%),
+      #0A0A0B;
+  }
+}

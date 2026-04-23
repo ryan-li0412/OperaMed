@@ -1,0 +1,58 @@
+import type { ActivityEntry } from "./types";
+
+export const activityFeed: ActivityEntry[] = [
+  {
+    id: "act_01",
+    actor: "Sistema",
+    actorAvatar: "",
+    action: "Pagamento recebido",
+    target: "Marina Silva · R$ 350,00 via PIX",
+    timestamp: "2026-04-23T13:42:00Z",
+    type: "payment",
+  },
+  {
+    id: "act_02",
+    actor: "Ana (Secretária)",
+    actorAvatar: "https://i.pravatar.cc/100?img=40",
+    action: "Nova paciente cadastrada",
+    target: "Beatriz Lima Souza",
+    timestamp: "2026-04-23T12:18:00Z",
+    type: "patient",
+  },
+  {
+    id: "act_03",
+    actor: "Sistema",
+    actorAvatar: "",
+    action: "Consulta remarcada",
+    target: "Carlos Pereira · 24/04 → 26/04 às 09:00",
+    timestamp: "2026-04-23T11:05:00Z",
+    type: "appointment",
+  },
+  {
+    id: "act_04",
+    actor: "Ana (Secretária)",
+    actorAvatar: "https://i.pravatar.cc/100?img=40",
+    action: "Lead convertido em paciente",
+    target: "Roberto Alves Mendes",
+    timestamp: "2026-04-23T09:30:00Z",
+    type: "lead",
+  },
+  {
+    id: "act_05",
+    actor: "Sistema",
+    actorAvatar: "",
+    action: "Lembrete enviado",
+    target: "14 pacientes receberam SMS · consultas de amanhã",
+    timestamp: "2026-04-23T08:00:00Z",
+    type: "system",
+  },
+  {
+    id: "act_06",
+    actor: "Dra. Camila",
+    actorAvatar: "https://i.pravatar.cc/100?img=47",
+    action: "Prontuário atualizado",
+    target: "Marina Silva · consulta 08/04",
+    timestamp: "2026-04-23T07:50:00Z",
+    type: "patient",
+  },
+];

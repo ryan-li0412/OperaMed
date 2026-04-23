@@ -1,0 +1,248 @@
+import type { Appointment } from "./types";
+
+// Anchor date: 2026-04-23 (today in context). Generate a week around it.
+const today = "2026-04-23";
+
+function mkDate(day: string, time: string) {
+  return `${day}T${time}:00`;
+}
+
+export const appointments: Appointment[] = [
+  // Monday 2026-04-20
+  {
+    id: "apt_01",
+    patientId: "pat_01",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-20", "08:30"),
+    end: mkDate("2026-04-20", "09:00"),
+    type: "consulta",
+    status: "realizada",
+    room: "Consultório 1",
+    value: 350,
+    paymentStatus: "pago",
+  },
+  {
+    id: "apt_02",
+    patientId: "pat_02",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-20", "09:30"),
+    end: mkDate("2026-04-20", "10:00"),
+    type: "retorno",
+    status: "realizada",
+    room: "Consultório 1",
+    value: 200,
+    paymentStatus: "pago",
+  },
+  {
+    id: "apt_03",
+    patientId: "pat_04",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-20", "10:30"),
+    end: mkDate("2026-04-20", "11:30"),
+    type: "procedimento",
+    status: "realizada",
+    room: "Sala 2",
+    value: 800,
+    paymentStatus: "pago",
+  },
+
+  // Tuesday 2026-04-21
+  {
+    id: "apt_04",
+    patientId: "pat_05",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-21", "09:00"),
+    end: mkDate("2026-04-21", "09:30"),
+    type: "consulta",
+    status: "realizada",
+    room: "Consultório 1",
+    value: 350,
+    paymentStatus: "pago",
+  },
+  {
+    id: "apt_05",
+    patientId: "pat_07",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-21", "11:00"),
+    end: mkDate("2026-04-21", "11:30"),
+    type: "retorno",
+    status: "realizada",
+    room: "Consultório 1",
+    value: 200,
+    paymentStatus: "pago",
+  },
+
+  // Wednesday 2026-04-22
+  {
+    id: "apt_06",
+    patientId: "pat_08",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-22", "14:00"),
+    end: mkDate("2026-04-22", "14:30"),
+    type: "consulta",
+    status: "realizada",
+    room: "Consultório 1",
+    value: 350,
+    paymentStatus: "pendente",
+  },
+
+  // Thursday 2026-04-23 (TODAY) — focus day
+  {
+    id: "apt_07",
+    patientId: "pat_01",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-23", "08:30"),
+    end: mkDate("2026-04-23", "09:00"),
+    type: "consulta",
+    status: "realizada",
+    room: "Consultório 1",
+    value: 350,
+    paymentStatus: "pago",
+    notes: "Pressão arterial estabilizada. Manter medicação.",
+  },
+  {
+    id: "apt_08",
+    patientId: "pat_02",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-23", "09:30"),
+    end: mkDate("2026-04-23", "10:00"),
+    type: "retorno",
+    status: "realizada",
+    room: "Consultório 1",
+    value: 200,
+    paymentStatus: "pago",
+  },
+  {
+    id: "apt_09",
+    patientId: "pat_03",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-23", "10:30"),
+    end: mkDate("2026-04-23", "11:30"),
+    type: "procedimento",
+    status: "realizada",
+    room: "Sala 2",
+    value: 800,
+    paymentStatus: "pago",
+  },
+  {
+    id: "apt_10",
+    patientId: "pat_04",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-23", "14:00"),
+    end: mkDate("2026-04-23", "14:30"),
+    type: "consulta",
+    status: "confirmada",
+    room: "Consultório 1",
+    value: 350,
+    paymentStatus: "pendente",
+  },
+  {
+    id: "apt_11",
+    patientId: "pat_05",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-23", "14:30"),
+    end: mkDate("2026-04-23", "15:00"),
+    type: "retorno",
+    status: "confirmada",
+    room: "Consultório 1",
+    value: 200,
+    paymentStatus: "pendente",
+  },
+  {
+    id: "apt_12",
+    patientId: "pat_07",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-23", "15:00"),
+    end: mkDate("2026-04-23", "15:30"),
+    type: "consulta",
+    status: "confirmada",
+    room: "Consultório 1",
+    value: 350,
+    paymentStatus: "pendente",
+  },
+  {
+    id: "apt_13",
+    patientId: "",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-23", "15:30"),
+    end: mkDate("2026-04-23", "16:00"),
+    type: "bloqueio",
+    status: "confirmada",
+    room: "Consultório 1",
+    value: 0,
+    paymentStatus: "pago",
+    notes: "Reunião administrativa",
+  },
+  {
+    id: "apt_14",
+    patientId: "pat_08",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-23", "16:30"),
+    end: mkDate("2026-04-23", "17:00"),
+    type: "consulta",
+    status: "pendente",
+    room: "Consultório 1",
+    value: 350,
+    paymentStatus: "pendente",
+  },
+
+  // Friday 2026-04-24
+  {
+    id: "apt_15",
+    patientId: "pat_06",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-24", "09:00"),
+    end: mkDate("2026-04-24", "09:30"),
+    type: "consulta",
+    status: "confirmada",
+    room: "Consultório 1",
+    value: 350,
+    paymentStatus: "pendente",
+  },
+  {
+    id: "apt_16",
+    patientId: "pat_01",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-24", "10:30"),
+    end: mkDate("2026-04-24", "11:00"),
+    type: "retorno",
+    status: "confirmada",
+    room: "Consultório 1",
+    value: 200,
+    paymentStatus: "pendente",
+  },
+  {
+    id: "apt_17",
+    patientId: "pat_03",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-24", "14:00"),
+    end: mkDate("2026-04-24", "15:00"),
+    type: "procedimento",
+    status: "confirmada",
+    room: "Sala 2",
+    value: 800,
+    paymentStatus: "pendente",
+  },
+
+  // Saturday 2026-04-25
+  {
+    id: "apt_18",
+    patientId: "pat_02",
+    doctorId: "dr_camila",
+    start: mkDate("2026-04-25", "09:00"),
+    end: mkDate("2026-04-25", "09:30"),
+    type: "consulta",
+    status: "confirmada",
+    room: "Consultório 1",
+    value: 350,
+    paymentStatus: "pendente",
+  },
+];
+
+export function appointmentsForDay(date: string) {
+  return appointments.filter((a) => a.start.startsWith(date));
+}
+
+export function getTodayAppointments() {
+  return appointmentsForDay(today);
+}
