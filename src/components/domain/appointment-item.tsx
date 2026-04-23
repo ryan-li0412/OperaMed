@@ -18,8 +18,8 @@ const statusConfig = {
 };
 
 const typeColors: Record<Appointment["type"], string> = {
-  consulta: "bg-om-yellow",
-  retorno: "bg-om-info",
+  consulta: "bg-om-blue",
+  retorno: "bg-om-warning",
   procedimento: "bg-om-success",
   bloqueio: "bg-om-stone-400",
 };

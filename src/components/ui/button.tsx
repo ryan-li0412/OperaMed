@@ -7,10 +7,11 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        primary: "bg-om-black text-om-cream hover:bg-om-ink active:scale-[0.98]",
-        accent: "bg-om-yellow text-om-black hover:bg-om-yellow-deep active:scale-[0.98]",
+        primary: "bg-om-blue text-white hover:bg-om-blue-deep active:scale-[0.98]",
+        accent: "bg-om-blue text-white hover:bg-om-blue-deep active:scale-[0.98]",
+        dark: "bg-om-black text-white hover:bg-om-ink active:scale-[0.98]",
         outline:
-          "border border-om-black/10 bg-transparent text-om-black hover:bg-om-black/5 hover:border-om-black/20",
+          "border border-om-black/10 bg-transparent text-om-black hover:bg-om-blue/5 hover:border-om-blue/30",
         ghost: "bg-transparent text-om-black hover:bg-om-black/5",
         destructive: "bg-om-danger text-white hover:bg-om-danger/90",
         inverse:

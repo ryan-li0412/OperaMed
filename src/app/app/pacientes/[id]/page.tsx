@@ -63,7 +63,7 @@ export default function PatientProfilePage({ params }: { params: { id: string } 
         {/* Hero card */}
         <Card className="overflow-hidden">
           <div className="bg-gradient-to-br from-om-black to-om-ink h-32 relative grain-overlay">
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(245,230,99,0.15),transparent_50%)]" />
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(37,99,235,0.35),transparent_50%)]" />
           </div>
           <CardContent className="pt-0 pb-6 px-6 -mt-16 relative">
             <div className="flex items-end gap-6 flex-wrap">
@@ -152,8 +152,8 @@ export default function PatientProfilePage({ params }: { params: { id: string } 
                     <div className="space-y-5">
                       {patientAppts.reverse().slice(0, 6).map((apt) => (
                         <div key={apt.id} className="flex gap-4 relative">
-                          <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-om-yellow ring-4 ring-white z-10">
-                            <div className="h-2 w-2 rounded-full bg-om-black" />
+                          <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-om-blue ring-4 ring-white z-10">
+                            <div className="h-2 w-2 rounded-full bg-white" />
                           </div>
                           <div className="flex-1 bg-om-mist/40 rounded-lg p-4">
                             <div className="flex items-start justify-between gap-2 mb-1">

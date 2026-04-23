@@ -36,7 +36,7 @@ export function KpiCard({
       className={cn(
         "group relative overflow-hidden rounded-xl p-6 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:shadow-md",
         accent
-          ? "bg-om-black text-om-cream border border-om-black"
+          ? "bg-om-blue text-white border border-om-blue"
           : "bg-white border border-om-black/[0.06] shadow-xs",
         className
       )}
@@ -46,7 +46,7 @@ export function KpiCard({
           <div
             className={cn(
               "text-micro uppercase tracking-wider font-semibold mb-2",
-              accent ? "text-om-yellow" : "text-om-stone-600"
+              accent ? "text-white/70" : "text-om-stone-600"
             )}
           >
             {label}
@@ -59,7 +59,7 @@ export function KpiCard({
           <div
             className={cn(
               "flex h-10 w-10 items-center justify-center rounded-lg",
-              accent ? "bg-om-yellow text-om-black" : "bg-om-yellow-soft text-om-black"
+              accent ? "bg-white/15 text-white" : "bg-om-blue-soft text-om-blue-deep"
             )}
           >
             {icon}
@@ -72,16 +72,16 @@ export function KpiCard({
           <div
             className={cn(
               "inline-flex items-center gap-1 text-body-sm font-medium",
-              trendPositive && (accent ? "text-om-yellow" : "text-om-success"),
-              trendNegative && "text-om-danger",
-              !trendPositive && !trendNegative && "text-om-stone-600"
+              trendPositive && (accent ? "text-white" : "text-om-success"),
+              trendNegative && (accent ? "text-white/90" : "text-om-danger"),
+              !trendPositive && !trendNegative && (accent ? "text-white/70" : "text-om-stone-600")
             )}
           >
             {trendPositive && <ArrowUpRight className="h-3.5 w-3.5" />}
             {trendNegative && <ArrowDownRight className="h-3.5 w-3.5" />}
             <span className="tabular-nums">{Math.abs(trend.value).toFixed(1)}%</span>
             {trend.label && (
-              <span className={cn("text-om-stone-600", accent && "text-om-cream/60")}>
+              <span className={cn("text-om-stone-600", accent && "text-white/60")}>
                 {trend.label}
               </span>
             )}
@@ -92,8 +92,8 @@ export function KpiCard({
             data={sparklineData}
             width={80}
             height={30}
-            color={accent ? "#F5E663" : "#0A0A0B"}
-            fill={accent ? "rgba(245,230,99,0.15)" : "rgba(245,230,99,0.3)"}
+            color={accent ? "#FFFFFF" : "#2563EB"}
+            fill={accent ? "rgba(255,255,255,0.2)" : "rgba(37,99,235,0.2)"}
           />
         )}
         {children}

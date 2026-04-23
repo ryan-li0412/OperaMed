@@ -4,28 +4,28 @@
 
 @layer base {
   :root {
-    --bg-base: 250 250 247;
+    --bg-base: 248 250 252;
     --bg-surface: 255 255 255;
     --bg-surface-elevated: 255 255 255;
-    --bg-surface-sunken: 242 242 238;
-    --text-primary: 10 10 11;
-    --text-secondary: 107 107 102;
-    --text-tertiary: 168 168 163;
-    --border-subtle: 10 10 11;
-    --border-default: 10 10 11;
-    --accent: 245 230 99;
-    --accent-soft: 251 244 184;
-    --accent-deep: 212 196 58;
+    --bg-surface-sunken: 241 245 249;
+    --text-primary: 11 18 32;
+    --text-secondary: 71 85 105;
+    --text-tertiary: 148 163 184;
+    --border-subtle: 11 18 32;
+    --border-default: 11 18 32;
+    --accent: 37 99 235;
+    --accent-soft: 219 234 254;
+    --accent-deep: 30 64 175;
   }
 
   .dark {
-    --bg-base: 10 10 11;
-    --bg-surface: 23 23 26;
-    --bg-surface-elevated: 30 30 34;
-    --bg-surface-sunken: 14 14 16;
-    --text-primary: 250 250 247;
-    --text-secondary: 168 168 163;
-    --text-tertiary: 107 107 102;
+    --bg-base: 11 18 32;
+    --bg-surface: 15 23 42;
+    --bg-surface-elevated: 30 41 59;
+    --bg-surface-sunken: 2 6 23;
+    --text-primary: 248 250 252;
+    --text-secondary: 148 163 184;
+    --text-tertiary: 100 116 139;
     --border-subtle: 255 255 255;
     --border-default: 255 255 255;
   }
@@ -47,8 +47,8 @@
   }
 
   ::selection {
-    background-color: #F5E663;
-    color: #0A0A0B;
+    background-color: #2563EB;
+    color: #FFFFFF;
   }
 
   /* Tabular numbers for financial and time data */
@@ -111,9 +111,9 @@
   .skeleton {
     background: linear-gradient(
       90deg,
-      rgba(10, 10, 11, 0.04) 0%,
-      rgba(245, 230, 99, 0.12) 50%,
-      rgba(10, 10, 11, 0.04) 100%
+      rgba(11, 18, 32, 0.04) 0%,
+      rgba(37, 99, 235, 0.12) 50%,
+      rgba(11, 18, 32, 0.04) 100%
     );
     background-size: 200% 100%;
     animation: shimmer 2s linear infinite;
@@ -146,10 +146,10 @@
   .bg-gradient-hero {
     background: radial-gradient(
         ellipse at top right,
-        rgba(245, 230, 99, 0.15),
+        rgba(37, 99, 235, 0.25),
         transparent 50%
       ),
-      radial-gradient(ellipse at bottom left, rgba(245, 230, 99, 0.08), transparent 50%),
-      #0A0A0B;
+      radial-gradient(ellipse at bottom left, rgba(59, 130, 246, 0.15), transparent 50%),
+      #0B1220;
   }
 }

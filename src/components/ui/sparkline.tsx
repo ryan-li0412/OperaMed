@@ -17,8 +17,8 @@ export function Sparkline({
   data,
   width = 120,
   height = 40,
-  color = "#0A0A0B",
-  fill = "rgba(245,230,99,0.4)",
+  color = "#2563EB",
+  fill = "rgba(37,99,235,0.2)",
   className,
   showDots = false,
 }: SparklineProps) {

@@ -48,8 +48,8 @@ export function Sidebar() {
           collapsed && "justify-center"
         )}
       >
-        <div className="relative flex h-9 w-9 items-center justify-center rounded-lg bg-om-yellow shrink-0">
-          <span className="font-display font-bold text-om-black text-lg">O</span>
+        <div className="relative flex h-9 w-9 items-center justify-center rounded-lg bg-om-blue shrink-0">
+          <span className="font-display font-bold text-white text-lg">O</span>
           <span className="absolute -top-0.5 -right-0.5 h-2 w-2 rounded-full bg-om-success ring-2 ring-om-black" />
         </div>
         {!collapsed && (
@@ -90,7 +90,7 @@ export function Sidebar() {
               )}
             >
               {active && (
-                <span className="absolute left-0 top-1/2 -translate-y-1/2 h-5 w-0.5 bg-om-yellow rounded-r-full" />
+                <span className="absolute left-0 top-1/2 -translate-y-1/2 h-5 w-0.5 bg-om-blue rounded-r-full" />
               )}
               <Icon className="h-[18px] w-[18px] shrink-0" strokeWidth={active ? 2.25 : 1.75} />
               {!collapsed && <span>{item.label}</span>}
@@ -101,7 +101,7 @@ export function Sidebar() {
 
       {/* Upgrade card */}
       {!collapsed && (
-        <div className="mx-3 mb-3 p-4 rounded-xl bg-gradient-to-br from-om-yellow to-om-yellow-deep text-om-black">
+        <div className="mx-3 mb-3 p-4 rounded-xl bg-gradient-to-br from-om-blue to-om-blue-deep text-white">
           <div className="flex items-center gap-1.5 mb-1.5">
             <Sparkles className="h-3.5 w-3.5" />
             <span className="text-micro uppercase tracking-wider font-semibold">Pro</span>
@@ -109,7 +109,7 @@ export function Sidebar() {
           <div className="text-body-sm font-medium leading-snug mb-3">
             Desbloqueie prontuário, telemedicina e mais.
           </div>
-          <button className="w-full text-body-sm font-medium bg-om-black text-om-yellow rounded-md py-1.5 hover:bg-om-ink transition-colors">
+          <button className="w-full text-body-sm font-medium bg-white text-om-blue rounded-md py-1.5 hover:bg-om-cream transition-colors">
             Upgrade
           </button>
         </div>

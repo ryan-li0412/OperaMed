@@ -25,9 +25,9 @@ const weekDays = [
 const hours = Array.from({ length: 12 }, (_, i) => i + 8); // 08:00 → 19:00
 
 const typeConfig = {
-  consulta: { bg: "bg-om-yellow-soft", border: "border-om-yellow-deep/40", dot: "bg-om-yellow-deep" },
-  retorno: { bg: "bg-om-info/10", border: "border-om-info/30", dot: "bg-om-info" },
-  procedimento: { bg: "bg-om-success/10", border: "border-om-success/30", dot: "bg-om-success" },
+  consulta: { bg: "bg-om-blue-soft", border: "border-om-blue/40", dot: "bg-om-blue" },
+  retorno: { bg: "bg-[#FEF3C7]", border: "border-om-warning/40", dot: "bg-om-warning" },
+  procedimento: { bg: "bg-[#D1FAE5]", border: "border-om-success/40", dot: "bg-om-success" },
   bloqueio: { bg: "bg-om-mist", border: "border-om-stone-400/40", dot: "bg-om-stone-400" },
 };
 

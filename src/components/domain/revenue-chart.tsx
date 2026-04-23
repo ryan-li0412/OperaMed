@@ -11,25 +11,25 @@ export function RevenueChart() {
         <AreaChart data={revenueChart} margin={{ top: 10, right: 10, bottom: 0, left: 0 }}>
           <defs>
             <linearGradient id="fillReceitas" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#F5E663" stopOpacity={0.6} />
-              <stop offset="100%" stopColor="#F5E663" stopOpacity={0} />
+              <stop offset="0%" stopColor="#2563EB" stopOpacity={0.4} />
+              <stop offset="100%" stopColor="#2563EB" stopOpacity={0} />
             </linearGradient>
             <linearGradient id="fillDespesas" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#2A2A2E" stopOpacity={0.4} />
-              <stop offset="100%" stopColor="#2A2A2E" stopOpacity={0} />
+              <stop offset="0%" stopColor="#94A3B8" stopOpacity={0.3} />
+              <stop offset="100%" stopColor="#94A3B8" stopOpacity={0} />
             </linearGradient>
           </defs>
-          <CartesianGrid strokeDasharray="3 3" stroke="rgba(10,10,11,0.06)" vertical={false} />
+          <CartesianGrid strokeDasharray="3 3" stroke="rgba(11,18,32,0.06)" vertical={false} />
           <XAxis
             dataKey="day"
-            stroke="#A8A8A3"
+            stroke="#94A3B8"
             fontSize={12}
             tickLine={false}
             axisLine={false}
             dy={8}
           />
           <YAxis
-            stroke="#A8A8A3"
+            stroke="#94A3B8"
             fontSize={12}
             tickLine={false}
             axisLine={false}
@@ -37,16 +37,16 @@ export function RevenueChart() {
             width={40}
           />
           <Tooltip
-            cursor={{ stroke: "#0A0A0B", strokeWidth: 1, strokeDasharray: "4 4" }}
+            cursor={{ stroke: "#2563EB", strokeWidth: 1, strokeDasharray: "4 4" }}
             contentStyle={{
-              background: "#0A0A0B",
+              background: "#0B1220",
               border: "none",
               borderRadius: "8px",
               fontSize: "13px",
-              color: "#FAFAF7",
+              color: "#F8FAFC",
               padding: "8px 12px",
             }}
-            labelStyle={{ color: "#F5E663", fontWeight: 600, marginBottom: 4 }}
+            labelStyle={{ color: "#60A5FA", fontWeight: 600, marginBottom: 4 }}
             formatter={(value: number, name) => [
               formatCurrency(value),
               name === "receitas" ? "Receitas" : "Despesas",
@@ -55,14 +55,14 @@ export function RevenueChart() {
           <Area
             type="monotone"
             dataKey="receitas"
-            stroke="#0A0A0B"
+            stroke="#2563EB"
             strokeWidth={2}
             fill="url(#fillReceitas)"
           />
           <Area
             type="monotone"
             dataKey="despesas"
-            stroke="#6B6B66"
+            stroke="#64748B"
             strokeWidth={1.5}
             fill="url(#fillDespesas)"
           />

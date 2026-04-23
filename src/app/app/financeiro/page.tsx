@@ -44,7 +44,7 @@ export default function FinancialPage() {
       <div className="p-8 max-w-[1400px] mx-auto space-y-6">
         {/* Hero balance card */}
         <Card className="overflow-hidden bg-om-black text-om-cream border-om-black grain-overlay relative">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_90%_20%,rgba(245,230,99,0.15),transparent_60%)] pointer-events-none" />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_90%_20%,rgba(37,99,235,0.35),transparent_60%)] pointer-events-none" />
           <CardContent className="p-8 relative">
             <div className="flex items-start justify-between flex-wrap gap-6">
               <div>
@@ -77,8 +77,8 @@ export default function FinancialPage() {
                   </div>
                   <Sparkline
                     data={[38, 42, 45, 48, 52, 58, 62, 65, 68, 72, 75, 78]}
-                    color="#F5E663"
-                    fill="rgba(245,230,99,0.15)"
+                    color="#60A5FA"
+                    fill="rgba(96,165,250,0.2)"
                     width={160}
                     height={36}
                     className="mt-1"
@@ -93,8 +93,8 @@ export default function FinancialPage() {
                   </div>
                   <Sparkline
                     data={[12, 15, 13, 11, 14, 15, 13, 16, 14, 12, 15, 14]}
-                    color="#FAFAF7"
-                    fill="rgba(250,250,247,0.1)"
+                    color="#F8FAFC"
+                    fill="rgba(248,250,252,0.1)"
                     width={160}
                     height={36}
                     className="mt-1"

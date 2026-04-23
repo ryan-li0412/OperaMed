@@ -9,11 +9,11 @@ export default function LoginPage() {
     <div className="min-h-screen grid lg:grid-cols-2">
       {/* Left: editorial panel */}
       <div className="hidden lg:block relative bg-om-black text-om-cream p-12 overflow-hidden grain-overlay">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_70%,rgba(245,230,99,0.18),transparent_50%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_70%,rgba(37,99,235,0.35),transparent_50%)]" />
         <div className="relative h-full flex flex-col">
           <Link href="/" className="flex items-center gap-2.5">
-            <div className="h-10 w-10 rounded-lg bg-om-yellow flex items-center justify-center">
-              <span className="font-display font-bold text-om-black text-xl">O</span>
+            <div className="h-10 w-10 rounded-lg bg-om-blue flex items-center justify-center">
+              <span className="font-display font-bold text-white text-xl">O</span>
             </div>
             <span className="font-display font-bold text-heading-lg">OperaMed</span>
           </Link>
@@ -53,8 +53,8 @@ export default function LoginPage() {
         <div className="w-full max-w-sm animate-fade-up">
           <div className="lg:hidden mb-8">
             <Link href="/" className="flex items-center gap-2.5">
-              <div className="h-9 w-9 rounded-lg bg-om-black flex items-center justify-center">
-                <span className="font-display font-bold text-om-yellow">O</span>
+              <div className="h-9 w-9 rounded-lg bg-om-blue flex items-center justify-center">
+                <span className="font-display font-bold text-white">O</span>
               </div>
               <span className="font-display font-bold text-heading-md">OperaMed</span>
             </Link>

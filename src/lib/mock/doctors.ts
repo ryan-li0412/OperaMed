@@ -7,7 +7,7 @@ export const doctors: Doctor[] = [
     specialty: "Cardiologia",
     crm: "CRM/SP 128.456",
     avatar: "https://i.pravatar.cc/200?img=47",
-    color: "#F5E663",
+    color: "#2563EB",
   },
   {
     id: "dr_rafael",

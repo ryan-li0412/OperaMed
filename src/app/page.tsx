@@ -174,8 +174,8 @@ export default function LandingPage() {
       <nav className="sticky top-0 z-40 bg-om-cream/80 backdrop-blur-lg border-b border-om-black/[0.06]">
         <div className="max-w-[1200px] mx-auto flex items-center justify-between px-6 h-16">
           <Link href="/" className="flex items-center gap-2.5">
-            <div className="relative flex h-9 w-9 items-center justify-center rounded-lg bg-om-black">
-              <span className="font-display font-bold text-om-yellow text-lg">O</span>
+            <div className="relative flex h-9 w-9 items-center justify-center rounded-lg bg-om-blue">
+              <span className="font-display font-bold text-white text-lg">O</span>
             </div>
             <span className="font-display font-bold text-heading-md">OperaMed</span>
           </Link>
@@ -295,7 +295,7 @@ export default function LandingPage() {
                       <path
                         d="M0,50 Q20,40 40,35 T80,25 T120,20 T160,15 T200,10"
                         fill="none"
-                        stroke="#0A0A0B"
+                        stroke="#2563EB"
                         strokeWidth="2"
                       />
                     </svg>
@@ -312,8 +312,8 @@ export default function LandingPage() {
                   </div>
                 </div>
               </div>
-              <div className="absolute -bottom-6 -right-6 bg-om-yellow rounded-xl p-4 shadow-xl rotate-3 hover:rotate-0 transition-transform">
-                <div className="flex items-center gap-2 text-om-black">
+              <div className="absolute -bottom-6 -right-6 bg-om-blue rounded-xl p-4 shadow-xl rotate-3 hover:rotate-0 transition-transform">
+                <div className="flex items-center gap-2 text-white">
                   <Zap className="h-4 w-4" />
                   <span className="font-display font-bold text-body-sm">
                     Load em 0.8s
@@ -370,7 +370,7 @@ export default function LandingPage() {
               >
                 <div
                   className={`h-10 w-10 rounded-lg flex items-center justify-center mb-4 ${
-                    i === 0 ? "bg-om-yellow text-om-black" : "bg-om-yellow-soft text-om-black"
+                    i === 0 ? "bg-white/15 text-white" : "bg-om-blue-soft text-om-blue-deep"
                   }`}
                 >
                   <f.icon className="h-5 w-5" />
@@ -443,7 +443,7 @@ export default function LandingPage() {
                 }
               >
                 {plan.featured && (
-                  <div className="absolute top-0 right-0 bg-om-yellow text-om-black text-micro font-bold uppercase tracking-wider px-3 py-1 rounded-bl-lg">
+                  <div className="absolute top-0 right-0 bg-om-blue text-white text-micro font-bold uppercase tracking-wider px-3 py-1 rounded-bl-lg">
                     Mais popular
                   </div>
                 )}
@@ -495,8 +495,8 @@ export default function LandingPage() {
               >
                 <summary className="flex items-center justify-between list-none">
                   <span className="font-display font-semibold text-heading-md pr-4">{faq.q}</span>
-                  <div className="h-6 w-6 rounded-full bg-om-black/5 flex items-center justify-center shrink-0 group-open:bg-om-yellow transition-colors">
-                    <span className="text-om-black font-bold">+</span>
+                  <div className="h-6 w-6 rounded-full bg-om-black/5 flex items-center justify-center shrink-0 group-open:bg-om-blue group-open:text-white transition-colors">
+                    <span className="font-bold">+</span>
                   </div>
                 </summary>
                 <p className="mt-4 text-body text-om-stone-600 leading-relaxed">{faq.a}</p>
@@ -535,8 +535,8 @@ export default function LandingPage() {
           <div className="grid md:grid-cols-4 gap-8 mb-12">
             <div>
               <Link href="/" className="flex items-center gap-2 mb-4">
-                <div className="h-8 w-8 rounded-lg bg-om-yellow flex items-center justify-center">
-                  <span className="font-display font-bold text-om-black">O</span>
+                <div className="h-8 w-8 rounded-lg bg-om-blue flex items-center justify-center">
+                  <span className="font-display font-bold text-white">O</span>
                 </div>
                 <span className="font-display font-bold text-om-cream">OperaMed</span>
               </Link>
